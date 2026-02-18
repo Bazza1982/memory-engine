@@ -1,0 +1,25 @@
+name: memory-engine
+version: 1.0.0
+description: 程序驱动的确定性Agent记忆系统
+entry: src/skill/index.js
+runtime: node
+
+tools:
+  - memory_write
+  - memory_read
+  - task_create
+  - task_update
+  - task_get
+  - memory_status
+
+hooks:
+  - pre_user_input
+  - post_tool_call
+  - post_response
+
+dependencies:
+  node: ">=18"
+  storage:
+    - memory/events.jsonl
+    - memory/tasks/
+    - memory/vector-index.json

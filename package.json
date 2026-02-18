@@ -1,0 +1,12 @@
+{
+  "name": "memory-engine",
+  "version": "1.0.0",
+  "description": "程序驱动的确定性Agent记忆系统",
+  "main": "src/skill/index.js",
+  "scripts": {
+    "test": "node --test",
+    "daemon": "node src/maintenance/daemon.js"
+  },
+  "keywords": ["openclaw", "memory", "agent"],
+  "license": "MIT"
+}
